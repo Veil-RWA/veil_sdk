@@ -1,0 +1,20 @@
+{
+  "name": "veil-sdk",
+  "version": "0.1.0",
+  "description": "Veil privacy-pool SDK: client-side note discovery + ERC-3643 balances (STRK20 §5.4; the viewing key never leaves the device) plus a SNIP-36 prover client (VeilProver) to execute pool functions via derive -> prove -> settle.",
+  "type": "module",
+  "main": "src/index.ts",
+  "keywords": ["starknet", "veil", "privacy", "snip-36", "stwo", "erc-3643", "zero-knowledge"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@scure/starknet": "^1.0.0",
+    "starknet": "^6.11.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
